@@ -9,13 +9,13 @@ function findCentre() {
         alert("Suggested centres: Hoshiarpur Bypass and Bus Stand.");
     }
     else if (city == "amritsar") {
-        alert("Suggested centre: Collection point on the Jalandhar-side of Amritsar.");
+        alert("Suggested centre: All India Pingalwara Charitable Society, Amritsar.");
     }
     else if (city == "phagwara") {
         alert("Suggested centre: Community collection point in Phagwara.");
     }
     else {
-        alert("No sample centre listed for this city. Please contact the organisers by email.");
+        alert("No centre listed for this city. Please contact the organisers by email.");
     }
 }
 
@@ -49,6 +49,6 @@ function pickup() {
         alert("Pickup is available for 10 or more garments.");
     }
     else {
-        alert("Thank you, " + name + "! Your pickup request is noted for this demo.");
+        alert("Thank you, " + name + "! Your pickup request is noted.");
     }
 }
