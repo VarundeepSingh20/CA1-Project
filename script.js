@@ -1,6 +1,6 @@
 // Find a suggested collection centre
 function findCentre() {
-    var city = document.getElementById("city").value.toLowerCase();
+    var city = document.getElementById("city").value.trim().toLowerCase();
 
     if (city == "jalandhar") {
         alert("Suggested centre: Community Centre near PAP Chowk, Jalandhar.");
